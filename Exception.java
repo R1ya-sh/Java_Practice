@@ -15,6 +15,11 @@ public class Exception {
             System.out.println("Cannot divide by zero");
 
         }
+        finally {
+
+            System.out.println("Execution completed");
+
+        }
 
     }
 }
